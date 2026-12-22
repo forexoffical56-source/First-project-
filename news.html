@@ -1,1 +1,241 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FOREX | News Center</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #160000;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #100000;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #501010;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: red;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ff3333;
+}
+
+.hero {
+    padding: 75px 7%;
+    background: linear-gradient(120deg, #450000, #160000);
+    animation: fade 1s ease;
+}
+
+.hero p {
+    color: #ff5555;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #ff2929;
+}
+
+.hero .description {
+    color: #d0baba;
+    line-height: 1.8;
+    letter-spacing: 0;
+}
+
+.section {
+    padding: 45px 7%;
+}
+
+.section h2 {
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.news-card {
+    background: #280707;
+    border: 1px solid #591414;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.news-card:hover {
+    transform: translateY(-7px);
+    border-color: #ff3333;
+}
+
+.news-image {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.news-content {
+    padding: 20px;
+}
+
+.news-content small {
+    color: #ff5555;
+    letter-spacing: 2px;
+}
+
+.news-content h3 {
+    margin: 13px 0;
+    font-size: 20px;
+}
+
+.news-content p {
+    color: #bca7a7;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+footer {
+    background: #100000;
+    text-align: center;
+    padding: 25px;
+    color: #aa8888;
+    font-size: 12px;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">FOREX<span>.</span></div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="news.html">News</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <p>GLOBAL NEWS NETWORK</p>
+
+    <h1>EXPLORE <span>THE WORLD.</span></h1>
+
+    <p class="description">
+        Discover trending stories, breaking news,
+        sports, finance, business and technology.
+    </p>
+</section>
+
+<section class="section">
+
+    <h2>Latest News</h2>
+
+    <div class="news-grid">
+
+        <article class="news-card">
+            <img class="news-image"
+            src="https://images.unsplash.com/photo-1495020689067-958852a7765e?w=700"
+            alt="Newspaper">
+            <div class="news-content">
+                <small>WORLD NEWS</small>
+                <h3>Global News & Headlines</h3>
+                <p>Discover important stories and updates from around the world.</p>
+            </div>
+        </article>
+
+        <article class="news-card">
+            <img class="news-image"
+            src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?w=700"
+            alt="Sports">
+            <div class="news-content">
+                <small>SPORTS</small>
+                <h3>Sports Updates</h3>
+                <p>Explore sports stories, competitions and trending moments.</p>
+            </div>
+        </article>
+
+        <article class="news-card">
+            <img class="news-image"
+            src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=700"
+            alt="Financial market">
+            <div class="news-content">
+                <small>FINANCE</small>
+                <h3>Financial Markets</h3>
+                <p>Explore financial developments and market news.</p>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 FOREX. ALL RIGHTS RESERVED.
+</footer>
+
+</body>
+</html>
+
