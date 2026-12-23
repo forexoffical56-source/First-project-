@@ -1,11 +1,11 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>FOREX | News Center</title>
+<title>FOREX | Global News</title>
 
 <style>
 * {
@@ -15,154 +15,358 @@
 }
 
 body {
-    background: #160000;
-    color: white;
+    background: #0b1424;
+    color: #f4f5f7;
     font-family: Arial, sans-serif;
+    overflow-x: hidden;
 }
 
+/* HEADER */
+
 header {
-    background: #100000;
-    padding: 22px 7%;
+    background: #080e19;
+    min-height: 85px;
+    padding: 20px 7%;
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    border-bottom: 1px solid #501010;
+    justify-content: space-between;
+    border-bottom: 1px solid #293448;
 }
 
 .logo {
-    font-size: 30px;
+    font-size: 34px;
     font-weight: 900;
-    letter-spacing: 3px;
+    letter-spacing: 4px;
 }
 
 .logo span {
-    color: red;
+    color: #e02b3c;
 }
 
 nav {
     display: flex;
-    gap: 20px;
+    gap: 30px;
 }
 
 nav a {
-    color: white;
+    color: #dce2ec;
     text-decoration: none;
-    font-size: 14px;
+    font-size: 15px;
+    transition: .3s;
 }
 
 nav a:hover {
-    color: #ff3333;
+    color: #e02b3c;
 }
+
+/* HERO */
 
 .hero {
-    padding: 75px 7%;
-    background: linear-gradient(120deg, #450000, #160000);
-    animation: fade 1s ease;
+    background: linear-gradient(120deg, #17263d, #0b1424 75%);
+    padding: 90px 8%;
+    border-bottom: 1px solid #293448;
 }
 
-.hero p {
-    color: #ff5555;
-    letter-spacing: 4px;
-    font-size: 12px;
+.hero-inner {
+    max-width: 1450px;
+    margin: auto;
+}
+
+.hero .tag {
+    color: #ff4355;
+    letter-spacing: 6px;
+    font-weight: bold;
+    font-size: 14px;
 }
 
 .hero h1 {
-    font-size: clamp(38px, 7vw, 65px);
-    margin: 20px 0;
+    font-size: clamp(45px, 6vw, 82px);
+    margin: 22px 0;
+    line-height: 1.08;
+    font-weight: 900;
 }
 
 .hero h1 span {
-    color: #ff2929;
+    color: #e02b3c;
 }
 
 .hero .description {
-    color: #d0baba;
+    color: #b9c3d2;
+    font-size: 19px;
     line-height: 1.8;
-    letter-spacing: 0;
+    max-width: 720px;
 }
 
+/* CATEGORY BUTTONS */
+
+.categories {
+    background: #101b2d;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 1px solid #293448;
+}
+
+.category {
+    padding: 12px 20px;
+    border: 1px solid #39465b;
+    background: #172338;
+    color: #e5eaf1;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.category:hover,
+.category.active {
+    background: #d62839;
+    border-color: #d62839;
+    color: white;
+}
+
+/* NEWS SECTION */
+
 .section {
-    padding: 45px 7%;
+    width: 100%;
+    max-width: 1600px;
+    margin: auto;
+    padding: 55px 7%;
 }
 
 .section h2 {
-    font-size: 27px;
-    margin-bottom: 25px;
+    font-size: 32px;
+    margin-bottom: 30px;
+    border-left: 5px solid #e02b3c;
+    padding-left: 15px;
 }
 
 .news-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 22px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
 }
 
 .news-card {
-    background: #280707;
-    border: 1px solid #591414;
-    border-radius: 10px;
+    background: #151f30;
+    border: 1px solid #29374c;
+    border-radius: 9px;
     overflow: hidden;
+    cursor: pointer;
     transition: .3s;
 }
 
 .news-card:hover {
-    transform: translateY(-7px);
-    border-color: #ff3333;
+    transform: translateY(-6px);
+    border-color: #e02b3c;
+    box-shadow: 0 12px 30px rgba(0,0,0,.3);
 }
 
 .news-image {
     width: 100%;
-    height: 170px;
+    height: 220px;
     object-fit: cover;
+    display: block;
 }
 
 .news-content {
-    padding: 20px;
+    padding: 24px;
 }
 
-.news-content small {
-    color: #ff5555;
+.news-content small,
+.article-tag {
+    color: #ff5364;
     letter-spacing: 2px;
-}
-
-.news-content h3 {
-    margin: 13px 0;
-    font-size: 20px;
-}
-
-.news-content p {
-    color: #bca7a7;
-    font-size: 14px;
-    line-height: 1.7;
-}
-
-footer {
-    background: #100000;
-    text-align: center;
-    padding: 25px;
-    color: #aa8888;
+    font-weight: bold;
     font-size: 12px;
 }
 
-@keyframes fade {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
+.news-content h3 {
+    margin: 14px 0;
+    font-size: 21px;
+    line-height: 1.4;
+}
+
+.news-content p {
+    color: #b5c0d0;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.read-more {
+    display: inline-block;
+    color: #ff5364;
+    font-weight: bold;
+    margin-top: 18px;
+}
+
+/* FULL ARTICLE ON SAME PAGE */
+
+.article {
+    display: none;
+    margin-top: 45px;
+    padding: 35px;
+    background: #151f30;
+    border: 1px solid #d62839;
+    border-radius: 10px;
+}
+
+.article.show {
+    display: block;
+}
+
+.article h2 {
+    border: none;
+    padding: 0;
+    margin: 15px 0;
+    font-size: clamp(27px, 4vw, 42px);
+    line-height: 1.25;
+}
+
+.article-image {
+    width: 100%;
+    max-height: 520px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.article p {
+    color: #c3ccda;
+    font-size: 17px;
+    line-height: 1.9;
+    margin: 17px 0;
+}
+
+.article video {
+    width: 100%;
+    max-height: 500px;
+    margin: 20px 0;
+    background: #000;
+    border-radius: 8px;
+}
+
+.close-btn {
+    background: #d62839;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.close-btn:hover {
+    background: #f03b4c;
+}
+
+.empty {
+    display: none;
+    color: #b5c0d0;
+    padding: 20px 0;
+}
+
+/* FOOTER */
+
+footer {
+    background: #080e19;
+    text-align: center;
+    padding: 30px 15px;
+    color: #9ba8ba;
+    border-top: 1px solid #293448;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* DESKTOP */
+
+@media (min-width: 1400px) {
+    .news-grid {
+        grid-template-columns: repeat(4, 1fr);
     }
-    to {
-        opacity: 1;
-        transform: translateY(0);
+
+    .news-image {
+        height: 240px;
     }
 }
 
-@media(max-width: 600px) {
+/* TABLET */
+
+@media (max-width: 900px) {
+    .hero {
+        padding: 65px 6%;
+    }
+
+    .section {
+        padding: 45px 5%;
+    }
+
+    .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
     header {
         flex-direction: column;
         gap: 20px;
+        padding: 22px 15px;
     }
 
     nav {
-        flex-wrap: wrap;
-        justify-content: center;
+        gap: 25px;
+    }
+
+    .hero {
+        padding: 65px 7%;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero .description {
+        font-size: 16px;
+    }
+
+    .categories {
+        padding: 20px 12px;
+        gap: 9px;
+    }
+
+    .category {
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+
+    .section {
+        padding: 40px 6%;
+    }
+
+    .section h2 {
+        font-size: 27px;
+    }
+
+    .news-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .news-image {
+        height: 220px;
+    }
+
+    .article {
+        padding: 20px;
+    }
+
+    .article p {
+        font-size: 15px;
     }
 }
 </style>
@@ -180,61 +384,265 @@ footer {
 </header>
 
 <section class="hero">
-    <p>GLOBAL NEWS NETWORK</p>
+    <div class="hero-inner">
+        <p class="tag">FOREX GLOBAL NEWS NETWORK</p>
 
-    <h1>EXPLORE <span>THE WORLD.</span></h1>
+        <h1>
+            EXPLORE <span>THE WORLD.</span>
+        </h1>
 
-    <p class="description">
-        Discover trending stories, breaking news,
-        sports, finance, business and technology.
-    </p>
+        <p class="description">
+            Discover the latest stories, breaking news, sports,
+            finance, business and technology from around the world.
+        </p>
+    </div>
 </section>
 
-<section class="section">
+<nav class="categories">
+    <button class="category active" data-category="all">All News</button>
+    <button class="category" data-category="world">World News</button>
+    <button class="category" data-category="sports">Sports</button>
+    <button class="category" data-category="financial">Financial</button>
+    <button class="category" data-category="business">Business</button>
+    <button class="category" data-category="technology">Technology</button>
+    <button class="category" data-category="trending">Trending</button>
+</nav>
 
-    <h2>Latest News</h2>
+<main class="section">
 
-    <div class="news-grid">
+    <h2 id="section-title">Latest News</h2>
 
-        <article class="news-card">
+    <div class="news-grid" id="newsGrid">
+
+        <article class="news-card" data-category="world"
+        onclick="openArticle('article1')">
             <img class="news-image"
-            src="https://images.unsplash.com/photo-1495020689067-958852a7765e?w=700"
-            alt="Newspaper">
+            src="https://images.unsplash.com/photo-1495020689067-958852a7765e?w=900"
+            alt="World newspaper">
+
             <div class="news-content">
                 <small>WORLD NEWS</small>
                 <h3>Global News & Headlines</h3>
                 <p>Discover important stories and updates from around the world.</p>
+                <span class="read-more">Read Full Story →</span>
             </div>
         </article>
 
-        <article class="news-card">
+        <article class="news-card" data-category="sports"
+        onclick="openArticle('article2')">
             <img class="news-image"
-            src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?w=700"
+            src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?w=900"
             alt="Sports">
+
             <div class="news-content">
-                <small>SPORTS</small>
+                <small>SPORTS NEWS</small>
                 <h3>Sports Updates</h3>
                 <p>Explore sports stories, competitions and trending moments.</p>
+                <span class="read-more">Read Full Story →</span>
             </div>
         </article>
 
-        <article class="news-card">
+        <article class="news-card" data-category="financial"
+        onclick="openArticle('article3')">
             <img class="news-image"
-            src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=700"
+            src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=900"
             alt="Financial market">
+
             <div class="news-content">
-                <small>FINANCE</small>
+                <small>FINANCIAL NEWS</small>
                 <h3>Financial Markets</h3>
                 <p>Explore financial developments and market news.</p>
+                <span class="read-more">Read Full Story →</span>
+            </div>
+        </article>
+
+        <article class="news-card" data-category="business"
+        onclick="openArticle('article4')">
+            <img class="news-image"
+            src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=900"
+            alt="Business">
+
+            <div class="news-content">
+                <small>BUSINESS NEWS</small>
+                <h3>Business Around the World</h3>
+                <p>Explore companies, international trade and business stories.</p>
+                <span class="read-more">Read Full Story →</span>
+            </div>
+        </article>
+
+        <article class="news-card" data-category="technology"
+        onclick="openArticle('article5')">
+            <img class="news-image"
+            src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=900"
+            alt="Technology">
+
+            <div class="news-content">
+                <small>TECHNOLOGY NEWS</small>
+                <h3>Technology & Innovation</h3>
+                <p>Discover new technology, AI, gadgets and innovation.</p>
+                <span class="read-more">Read Full Story →</span>
+            </div>
+        </article>
+
+        <article class="news-card" data-category="trending"
+        onclick="openArticle('article6')">
+            <img class="news-image"
+            src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=900"
+            alt="Trending news">
+
+            <div class="news-content">
+                <small>TRENDING NEWS</small>
+                <h3>Trending Stories</h3>
+                <p>Explore stories attracting attention around the world.</p>
+                <span class="read-more">Read Full Story →</span>
             </div>
         </article>
 
     </div>
-</section>
+
+    <p class="empty" id="emptyMessage">
+        No stories in this category yet.
+    </p>
+
+    <!-- FULL ARTICLES: SAME PAGE -->
+
+    <section class="article" id="article1">
+        <span class="article-tag">WORLD NEWS</span>
+        <h2>Global News & Headlines</h2>
+        <img class="article-image"
+        src="https://images.unsplash.com/photo-1495020689067-958852a7765e?w=1400"
+        alt="World newspaper">
+
+        <p><strong>Write your full world news article here.</strong></p>
+        <p>Add your complete story, important details, background and updates here. You can include more paragraphs and your own photographs.</p>
+
+        <button class="close-btn" onclick="closeArticles()">Close Article</button>
+    </section>
+
+    <section class="article" id="article2">
+        <span class="article-tag">SPORTS NEWS</span>
+        <h2>Sports Updates</h2>
+        <img class="article-image"
+        src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?w=1400"
+        alt="Sports">
+
+        <p><strong>Write your full sports article here.</strong></p>
+        <p>Add match reports, player news, results and sports analysis.</p>
+
+        <button class="close-btn" onclick="closeArticles()">Close Article</button>
+    </section>
+
+    <section class="article" id="article3">
+        <span class="article-tag">FINANCIAL NEWS</span>
+        <h2>Financial Markets</h2>
+        <img class="article-image"
+        src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1400"
+        alt="Financial market">
+
+        <p><strong>Write your full financial article here.</strong></p>
+        <p>Add your forex, currency, stock, gold and market updates here.</p>
+
+        <button class="close-btn" onclick="closeArticles()">Close Article</button>
+    </section>
+
+    <section class="article" id="article4">
+        <span class="article-tag">BUSINESS NEWS</span>
+        <h2>Business Around the World</h2>
+        <img class="article-image"
+        src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1400"
+        alt="Business">
+
+        <p><strong>Write your full business article here.</strong></p>
+        <p>Add company updates, trade news and business reports.</p>
+
+        <button class="close-btn" onclick="closeArticles()">Close Article</button>
+    </section>
+
+    <section class="article" id="article5">
+        <span class="article-tag">TECHNOLOGY NEWS</span>
+        <h2>Technology & Innovation</h2>
+        <img class="article-image"
+        src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1400"
+        alt="Technology">
+
+        <p><strong>Write your full technology article here.</strong></p>
+        <p>Add your AI, gadgets, software and innovation news here.</p>
+
+        <button class="close-btn" onclick="closeArticles()">Close Article</button>
+    </section>
+
+    <section class="article" id="article6">
+        <span class="article-tag">TRENDING NEWS</span>
+        <h2>Trending Stories</h2>
+        <img class="article-image"
+        src="https://images.unsplash.com/photo-1504711434969-e33886168c5f?w=1400"
+        alt="Trending news">
+
+        <p><strong>Write your full trending article here.</strong></p>
+        <p>Add the story, background and reasons it is attracting attention.</p>
+
+        <button class="close-btn" onclick="closeArticles()">Close Article</button>
+    </section>
+
+</main>
 
 <footer>
     © 2026 FOREX. ALL RIGHTS RESERVED.
 </footer>
+
+<script>
+const buttons = document.querySelectorAll(".category");
+const cards = document.querySelectorAll(".news-card");
+const title = document.getElementById("section-title");
+const empty = document.getElementById("emptyMessage");
+
+buttons.forEach(button => {
+    button.addEventListener("click", () => {
+        const category = button.dataset.category;
+        let count = 0;
+
+        buttons.forEach(item => item.classList.remove("active"));
+        button.classList.add("active");
+
+        title.textContent = category === "all"
+            ? "Latest News"
+            : button.textContent;
+
+        closeArticles();
+
+        cards.forEach(card => {
+            const show = category === "all" ||
+                card.dataset.category === category;
+
+            card.style.display = show ? "block" : "none";
+
+            if (show) count++;
+        });
+
+        empty.style.display = count ? "none" : "block";
+    });
+});
+
+function openArticle(id) {
+    closeArticles();
+
+    const article = document.getElementById(id);
+
+    if (article) {
+        article.classList.add("show");
+        article.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+    }
+}
+
+function closeArticles() {
+    document.querySelectorAll(".article").forEach(article => {
+        article.classList.remove("show");
+    });
+}
+</script>
 
 </body>
 </html>
