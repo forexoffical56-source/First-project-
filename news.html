@@ -74,6 +74,34 @@
     @media(max-width:1000px){.nav{gap:15px}.nav a{font-size:10px}.news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.featured{grid-template-columns:1fr 1fr}.featured-content{padding:28px}}
     @media(max-width:700px){.wrap{width:calc(100% - 36px)}.header-inner{height:72px}.brand{font-size:26px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:72px;left:0;right:0;padding:20px 22px 24px;background:rgba(6,9,15,.99);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:19px}.nav.open{display:flex}.header-cta{display:none}.page-intro{padding:52px 0 26px}.page-intro h1{font-size:46px}.page-intro p{font-size:13px}.toolbar{align-items:stretch}.filters{gap:7px}.filter{padding:9px 11px;font-size:9px}.search{width:100%}.featured{grid-template-columns:1fr}.featured-visual{min-height:240px}.featured-content{padding:25px}.featured-content h2{font-size:29px}.news-grid{grid-template-columns:1fr;gap:14px}.story-image{height:220px}.story-body{padding:20px}.story-body h3{font-size:21px}.article-reader{margin:25px 0 40px}.article-copy{font-size:14px}.footer-inner{flex-direction:column;text-align:center}.footer-brand{order:-1}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+    
+/* FOREX STARry MOUNTAIN BACKGROUND */
+
+html {
+  min-height: 100%;
+  background: #000;
+}
+
+body {
+  background: transparent !important;
+  position: relative;
+  isolation: isolate;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(
+      rgba(0,0,0,0.28),
+      rgba(0,0,0,0.48)
+    ),
+    url("starry-mountain.jpg") center center / cover no-repeat;
+  pointer-events: none;
+}
+
   </style>
 </head>
 <body>
